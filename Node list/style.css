@@ -1,0 +1,9 @@
+.mybtn {
+    font-size: 4rem;
+    margin: 10px;
+    border-radius: 5px;
+    border: none;
+    padding: 10px 15px;
+    background-color: skyblue;
+    color: white;
+}

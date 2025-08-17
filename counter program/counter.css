@@ -1,0 +1,31 @@
+#counlabel {
+    display: block;
+    font-size: 10em;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+
+.btn-container {
+    text-align: center;
+    
+}
+button {
+    width: 150px;
+    height: 75px;
+    padding: 10px 20px;
+    background-color :hsl(220, 81%, 61%);
+    color: white;
+    border-radius: 37.5px;
+    font-size: 1.5em;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.5s;
+
+}
+
+button:hover {
+    background-color: blue;
+    
+}
